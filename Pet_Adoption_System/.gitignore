@@ -1,0 +1,39 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Django migrations (except keep initial migrations if you want)
+*/migrations/*
+!*/migrations/__init__.py
+
+# Environment files
+.env
+*.venv
+venv/
+ENV/
+env/
+.envrc
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Media (user uploads, optional)
+media/
+
+# Static files (if collected by collectstatic)
+staticfiles/
+static/
+
+# Database (SQLite example)
+db.sqlite3
+
+# OS generated files
+.DS_Store
+Thumbs.db
